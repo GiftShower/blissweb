@@ -1,5 +1,5 @@
 baseURL = "https://tailbliss.netlify.app/"
-title = "TailBliss"
+title = "Bliss OS"
 
 languageCode = "en-us"
 DefaultContentLanguage = "en"
@@ -15,12 +15,13 @@ enableInlineShortcodes = true
 [params]
 author = "Nusser Studios"
 authorimage = "../assets/images/global/author.webp"
+bgimage = "../assets/images/global/colors.png"
 github = "https://github.com/nusserstudios"
 facebook = "https://facebook.com/nusserstudios"
 og_image = "/images/tailbliss-cover.png"
-sitename = "TailBliss"
-twitter = "@nusserstudios"
-description = "TailBliss is Hugo Starter"
+sitename = "BlissLabs"
+twitter = "@stayblissful"
+description = "BlissOS"
 
 [markup]
 [markup.goldmark]
