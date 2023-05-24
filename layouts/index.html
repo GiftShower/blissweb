@@ -147,7 +147,7 @@
 
     <!-- Hero section -->
     <div class="overflow-hidden sm:pt-6 lg:relative">
-        <div class="max-w-md px-4 mx-auto sm:max-w-3xl sm:px-6 lg:grid lg:max-w-7xl lg:grid-cols-2 lg:gap-12 lg:px-8">
+        <div class="max-w-md px-4 mx-auto sm:max-w-3xl sm:px-6 pb-8 lg:grid lg:max-w-7xl lg:grid-cols-2 lg:gap-12 lg:px-8">
             <div>
                 <div class="md:mt-8">
                     <div class="mt-6 sm:max-w-xl">
@@ -196,40 +196,20 @@
                 </div>
                 <div class="relative pl-4 -mr-40 sm:content-none sm:mx-auto sm:max-w-fit sm:px-0 lg:h-full lg:max-w-none lg:pl-12 box-border">
                     {{ $heroOne := resources.Get "images/pages/bliss15_multi.jpg" }}
-                    {{ $heroTwo := resources.Get "images/pages/bliss15_mmenu.jpg" }}
 
-                    {{ $tiny := ($heroOne.Fit "480x280 q80") }}
-                    {{ $small := ($heroOne.Fit "768x280 q80") }}
-                    {{ $medium := ($heroOne.Fit "1024x280 q80") }}
-                    {{ $large := ($heroOne.Fit "1374x1000 q80") }}
+                    {{ $tiny := ($heroOne.Resize "480x270") }}
+                    {{ $small := ($heroOne.Resize "768x432") }}
+                    {{ $medium := ($heroOne.Resize "1024x576") }}
+                    {{ $large := ($heroOne.Resize "1920x1080") }}
 
-                    {{ $tiny2 := ($heroTwo.Fit "480x280 q80") }}
-                    {{ $small2 := ($heroTwo.Fit "768x280 q80") }}
-                    {{ $medium2 := ($heroTwo.Fit "1024x280 q80") }}
-                    {{ $large2 := ($heroTwo.Fit "1374x1000 q80") }}
 
-                    <div class="bms fade">
-                        <img srcset="
+                    <img srcset="
                         {{- with $tiny.RelPermalink -}}{{.}} 480w{{- end -}}
                         {{- with $small.RelPermalink -}}, {{.}} 768w{{- end -}}
                         {{- with $medium.RelPermalink -}}, {{.}} 1024w{{- end -}}
                         {{- with $large.RelPermalink -}}, {{.}} 1374w{{- end -}}" src="{{ $heroOne.RelPermalink }}"
-                             alt="TailBliss Hacktoberfest Image"
-                             class="w-full rounded-lg shadow-xl lg:h-full lg:w-auto lg:max-w-2xl" loading="lazy" />
-                    </div>
-
-                    <div class="bms fade">
-                        <img srcset="
-                        {{- with $tiny2.RelPermalink -}}{{.}} 480w{{- end -}}
-                        {{- with $small2.RelPermalink -}}, {{.}} 768w{{- end -}}
-                        {{- with $medium2.RelPermalink -}}, {{.}} 1024w{{- end -}}
-                        {{- with $large2.RelPermalink -}}, {{.}} 1374w{{- end -}}" src="{{ $heroTwo.RelPermalink }}"
-                             alt="TailBliss Hacktoberfest Image"
-                             class="w-full rounded-lg shadow-xl lg:h-full lg:w-auto lg:max-w-2xl" loading="lazy" />
-                    </div>
-
-                    <a class="prev" id="prev">&#10094;</a>
-                    <a class="next" id="next">&#10095;</a>
+                         alt="BlissOS multitask img"
+                         class="w-full rounded-lg shadow-xl lg:h-full lg:w-auto lg:max-w-none" loading="lazy" />
                 </div>
             </div>
         </div>
@@ -594,7 +574,7 @@
             <div class="text-center">
                 <h2
                     class="text-3xl font-black tracking-tight text-indigo-500 capitalize dark:text-indigo-300 sm:text-4xl">
-                    From the blog
+                    Other projects
                 </h2>
                 <p class="max-w-2xl mx-auto mt-3 text-xl text-gray-200 sm:mt-4">Lorem ipsum dolor
                     sit amet consectetur,
