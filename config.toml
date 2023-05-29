@@ -58,4 +58,4 @@ privacyEnhanced = true
 [module]
   [module.hugoVersion]
     extended = true
-    min = "0.105.0"
+    min = "0.111.0"
