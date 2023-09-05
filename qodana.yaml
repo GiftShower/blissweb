@@ -1,0 +1,39 @@
+#-------------------------------------------------------------------------------#
+#               Qodana analysis is configured by qodana.yaml file               #
+#             https://www.jetbrains.com/help/qodana/qodana-yaml.html            #
+#-------------------------------------------------------------------------------#
+version: "1.0"
+
+#Specify inspection profile for code analysis
+profile:
+  name: qodana.inspect
+
+#Enable inspections
+#include:
+#  - name: <SomeEnabledInspectionId>
+
+#Disable inspections
+exclude:
+  - name: DisableInspection
+    paths:
+      - public/
+      - static/
+      - resources/
+
+#Execute shell command before Qodana execution (Applied in CI/CD pipeline)
+bootstrap: |+
+  set -eu
+  
+  apt install hugo
+  nodenv install 20.5.1
+  nodenv global 20.5.1
+  npm install -g yarn
+
+  npm install
+
+#Install IDE plugins before Qodana execution (Applied in CI/CD pipeline)
+#plugins:
+#  - id: <plugin.id> #(plugin id can be found at https://plugins.jetbrains.com)
+
+#Specify Qodana linter for analysis (Applied in CI/CD pipeline)
+linter: jetbrains/qodana-js:latest
