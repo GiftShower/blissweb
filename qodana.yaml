@@ -24,7 +24,6 @@ exclude:
 bootstrap: |+
   set -eu
   
-  apt install hugo
   nodenv install 20.5.1
   nodenv global 20.5.1
   npm install -g yarn
