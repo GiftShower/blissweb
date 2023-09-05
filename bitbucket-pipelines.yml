@@ -9,7 +9,7 @@ pipelines:
            - qodana
           image: jetbrains/qodana-js
           script:
-            - qodana --results-dir=$BITBUCKET_CLONE_DIR/.qodana --report-dir=$BITBUCKET_CLONE_DIR/.qodana/report --cache-dir=$BITBUCKET_CLONE_DIR/.qodana/cache --save-report -e QODANA_TOKEN=$QODANA_TOKEN
+            - qodana --results-dir=$BITBUCKET_CLONE_DIR/.qodana --report-dir=$BITBUCKET_CLONE_DIR/.qodana/report --cache-dir=$BITBUCKET_CLONE_DIR/.qodana/cache --save-report
           artifacts:
           - .qodana/report
 
