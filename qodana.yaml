@@ -21,14 +21,6 @@ exclude:
       - resources/
 
 #Execute shell command before Qodana execution (Applied in CI/CD pipeline)
-bootstrap: |+
-  set -eu
-  
-  nodenv install 20.5.1
-  nodenv global 20.5.1
-  npm install -g yarn
-
-  npm install
 
 #Install IDE plugins before Qodana execution (Applied in CI/CD pipeline)
 #plugins:
