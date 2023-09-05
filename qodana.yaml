@@ -1,24 +1,15 @@
 #-------------------------------------------------------------------------------#
-
 #               Qodana analysis is configured by qodana.yaml file               #
-
 #             https://www.jetbrains.com/help/qodana/qodana-yaml.html            #
-
 #-------------------------------------------------------------------------------#
-
 version: "1.0"
-
 exclude:
-
-  - name: DisableInspection
-
+  - name: All
     paths:
-
-      - public/
-
-      - static/
-
-      - resources/
-      - package-lock.json
       - package.json
-
+      - public/js/alpine.js
+      - public
+      - static
+      - resources
+      - .qodana
+      - tailwind.config.js
