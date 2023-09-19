@@ -33,13 +33,13 @@
             <button type="button"
                     class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
                 text-base px-5 py-2.5 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800
-                elv" onclick="dlVariant()">
+                elv" onclick="dlVariant('general',1)">
                 Generic
             </button>
             <button type="button"
                     class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
                 text-base px-5 py-2.5 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800
-                elv" onclick="">
+                elv" onclick="dlVariant('surface',1)">
                 Surface
             </button>
         </div>
@@ -75,13 +75,13 @@
             <button type="button"
                     class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
                 text-base px-5 py-2.5 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800
-                twlv">
+                twlv" onclick="dlVariant('general',2)">
                 Generic
             </button>
             <button type="button"
                     class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
                 text-base px-5 py-2.5 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800
-                twlv">
+                twlv" onclick="dlVariant('surface',2)">
                 Surface
             </button>
         </div>
@@ -117,13 +117,13 @@
             <button type="button"
                     class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
                 text-base px-5 py-2.5 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800
-                thrtn">
+                thrtn" onclick="dlVariant('general',3)">
                 Generic
             </button>
             <button type="button"
                     class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
                 text-base px-5 py-2.5 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800
-                thrtn">
+                thrtn" onclick="dlVariant('surface',3)" >
                 Surface
             </button>
         </div>
@@ -229,3 +229,41 @@
         border-right: 1px solid #fff;
     }
 </style>
+
+<script>
+    function dlVariant(isoType, version) {
+        let url = "https://sourceforge.net/projects/blissos-x86/files/Official/";
+        let isFoss;
+
+        if(version ===  1){
+            url = url.concat("BlissOS14/")
+            isFoss = document.getElementById('f1')
+        } else if (version === 2){
+            url = url.concat("BlissOS15/")
+            isFoss = document.getElementById('f2')
+        }
+        else {
+            url = url.concat("BlissOS16/")
+            isFoss = document.getElementById('f3')
+        }
+
+        if(isFoss.checked){
+            url = url.concat("FOSS/")
+        }
+        else {
+            if(version === 1) {
+                url = url.concat("OpenGApps/")
+            }
+            else url = url.concat("Gapps/")
+        }
+
+        if(isoType === 'general'){
+            url = url.concat("Generic/")
+        }
+        else if(isoType === 'surface'){
+            url = url.concat("Surface/")
+        }
+
+        window.open(url)
+    }
+</script>

@@ -26,11 +26,10 @@
         border: 1px solid rgba(255, 255, 255, 0.25);
     }
 </style>
-<main class="overflow-hidden  dark:from-[#110018] dark:to-[#732a35]">
-
+<main class="overflow-hidden dark:from-[#110018] dark:to-[#732a35]">
     <div class="bg-cover bg-center bgLight h-full" id="mainBG">
         <div class="max-w-screen-xl px-4 py-8 lg:py-16 mx-auto">
-            <div class="grid items-center gap-8 mb-8 sm:mb-0 lg:gap-12 lg:grid-cols-12">
+            <div class="grid items-center gap-8 mb-8 sm:mb-0 lg:gap-12 lg:grid-cols-12 h-screen -mt-[144px]">
                 <div class="col-span-6 px-4 text-center sm:mb-6 lg:text-left lg:mb-0">
                     <h1
                         class="mb-2 text-4xl font-extrabold leading-none tracking-tight text-gray-900 md:text-5xl xl:text-6xl dark:text-white">
@@ -38,24 +37,6 @@
                     <h2 class="pb-2 text-3xl font-light text-gray-800 dark:text-gray-300 md:text-4xl">
                         Android for your PC
                     </h2>
-                    <a href="https://sourceforge.net/projects/blissos-dev/files/Beta/"
-                       class="block py-4 mx-auto space-x-4 sm:inline-flex md:inline-flex sm:text-center sm:block">
-                        <span
-                              class="rounded bg-gray-50 px-2.5 py-1 text-sm font-bold text-gray-900 block max-w-fit mx-auto md:min-w-fit mb-2">
-                            Download
-                        </span>
-                        <span
-                              class="inline-flex items-center mb-2 space-x-1 text-sm font-medium text-gray-800 dark:text-white md:min-w-fit">
-                            <span>Available on SourceForge</span>
-                            <!-- Heroicon name: mini/chevron-right -->
-                            <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"
-                                 fill="currentColor" aria-hidden="true">
-                                <path fill-rule="evenodd"
-                                      d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z"
-                                      clip-rule="evenodd" />
-                            </svg>
-                        </span>
-                    </a>
                     <p
                        class="max-w-xl mx-auto mb-6 font-normal text-gray-900 lg:mx-0 xl:mb-2 md:text-lg xl:text-xl dark:text-gray-50">
                         An Android-based open source OS that incorporates many optimizations, features, and that supports many more devices.
@@ -64,7 +45,8 @@
                 <div class="col-span-6">
                     {{ $hero := resources.GetMatch "images/pages/bliss_pc_home.jpg" }}
                     <img src="{{ $hero.RelPermalink }}"
-                         width="100%" height="" alt="TailBliss Hero" class="w-full max-w-xl mx-auto rounded-lg" />
+                         width="100%" height="" alt="TailBliss Hero"
+                         class="w-full max-w-xl mx-auto border-gray-950 border-[16px] rounded-lg outline-gray-500 outline-2 outline " />
                 </div>
             </div>
         </div>
@@ -85,7 +67,7 @@
     <!-- More main page content here... -->
 
     <!-- Features section -->
-    <div class="relative bg-[#EBBBD3] dark:bg-[#18040A]">
+    <div class="relative bg-[#EBBBD3] dark:bg-[#18040A]" id="features">
         <div class="flex flex-col items-center lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
             <div class="relative sm:py-8 lg:py-0">
                 <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
@@ -294,6 +276,11 @@
                             on the side in most cases.
                         </p>
                     </div>
+                    <div class="mt-6">
+                        <a href="https://github.com/blissroms-x86" class="text-base font-medium text-indigo-400 dark:text-indigo-100">
+                            Visit our GitHub repository&nbsp&rarr;
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -317,7 +304,7 @@
     <div class="bg-[#F5E4DF] dark:bg-[#3d0626]">
         <div class="max-w-md px-4 mx-auto md:pt-12 md:pb-8 sm:max-w-3xl sm:px-6 sm:pb-8 lg:max-w-7xl lg:px-8 lg:mb-16">
             <div class="lg:grid lg:grid-cols-2 lg:items-center lg:gap-24">
-                <div class="glass px-8">
+                <div class="glass px-8 pb-6">
                     <h2 class="pt-6 text-3xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-4xl">
                         Support Us
                     </h2>
@@ -325,13 +312,8 @@
                         With the help of our users and fans, we've been able to grow from individual, passionate volunteers into a small but sustainable team.
                         Every little bit of support helps us improve our projects and tackle even more ambitious goals.
                     </p>
-                    <div class="my-6">
-                        <a href="#" class="text-base font-medium text-indigo-400 dark:text-indigo-100">
-                            Meet our investors and advisors&nbsp&rarr;
-                        </a>
-                    </div>
                 </div>
-                <div class="lg:grid lg:grid-cols-2 gap-8">
+                <div class="flex flex-row lg:grid lg:grid-cols-2 gap-8 mt-6">
                     <div class="col-span-1 px-8 py-8 glass">
                         <i class="text-6xl fa-brands fa-square-github"></i>
                         <p>Directly fund Bliss OS and get a badge on your GitHub profile to show your support.</p>
@@ -341,6 +323,15 @@
                         <p>A quick & easy way to donate. Use your preferred payment method to support us. </p>
                     </div>
                 </div>
+            </div>
+            <div class="items-center flex flex-row justify-around space-x-1 lg:gap-24 glass p-6 mt-6">
+                <h5 class="card-title">
+                    <img src="https://opencollective.com/static/images/opencollective-icon.svg" class="fab display-4" width="85.25rem" aria-hidden="true">
+                </h5>
+                <p class="card-text p-4">Bliss OS is also on OpenCollective, and you can contribute to our collective through the link here.</p>
+                <a href="https://opencollective.com/bliss-os/donate" target="_blank">
+                    <img src="https://opencollective.com/webpack/donate/button@2x.png?color=blue" width="300rem" class="lg:block hidden">
+                </a>
             </div>
         </div>
         <svg width="0" height="0">
@@ -360,10 +351,10 @@
     </div>
     <!-- Download section  -->
 
-    <div class="text-center relative bg-[#E1BDE1] dark:bg-[#291d29] dark:text-white">
+    <div id="dlmenu" class="text-center relative bg-[#E1BDE1] dark:bg-[#291d29] dark:text-white">
         <h2 class="text-4xl font-black tracking-tight mb-12">BlissOS Downloads</h2>
         {{ partial "dlselect.html" . }}
-        <p class="pt-12">*Not all Microsoft Surface devices need to use these builds. Check our Documentation to see which devices these builds are supported</p>
+        <p class="pt-12">*Not all Microsoft Surface devices need Surface builds. Check our Documentation to see which devices these builds are supported</p>
         <svg width="0" height="0">
             <defs>
                 <clipPath id="mask6" clipPathUnits="objectBoundingBox">
