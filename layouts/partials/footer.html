@@ -1,4 +1,4 @@
-<!-- Footer section -->
+<!-- Footer section.html -->
 {{ $alpine := resources.Get "js/alpine.js" | js.Build }}
 <script src="{{ $alpine.RelPermalink }}" defer></script>
 {{ $js := resources.Get "js/darkmode.js" | js.Build }}
