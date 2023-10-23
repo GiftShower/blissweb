@@ -15,7 +15,6 @@ module.exports = {
         'extra-loose': '2.5',
         '12': '3rem',
       },
-
       typography: (theme) => ({
         DEFAULT: {
           css: {

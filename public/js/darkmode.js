@@ -29,4 +29,19 @@
       }
     }
   });
+  var dlCard = document.getElementsByClassName("opt");
+  for (let element of dlCard) {
+    element.addEventListener("click", function() {
+      if (element.classList.contains("close")) {
+        element.classList.remove("close");
+        element.classList.add("open");
+        for (let elm of dlCard) {
+          if (elm !== element && elm.classList.contains("open")) {
+            elm.classList.remove("open");
+            elm.classList.add("close");
+          }
+        }
+      }
+    });
+  }
 })();
