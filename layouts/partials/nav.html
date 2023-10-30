@@ -1,4 +1,4 @@
-<div id="navbar" class="top-0 z-50 w-full text-gray-200 bg-gray-900 border-2 border-gray-900 sticky border-b-stone-200/10" style="transition: top 0.3s;" x-data="{ open: false }" :class="{'shouldScroll': open}">
+<div id="navbar" class="top-0 z-50 w-full sticky" style="transition: top 0.3s, background-color 0.3s; background-color: transparent;" x-data="{ open: false }" :class="{'shouldScroll': open}">
     <div class="flex flex-col max-w-full px-4 mx-auto md:items-center md:justify-between md:flex-row md:px-6 lg:px-8">
         <div class="flex flex-row items-center justify-between p-4">
             <a href="/" class="flex text-gray-100 transition duration-1000 ease-in-out group">
@@ -67,6 +67,31 @@
                 document.getElementById("navbar").style.top = "-80px";
             }
         }
+
+        if(currentScrollPos === 0) {
+            document.getElementById("navbar").style.backgroundColor = 'transparent';
+            if(localStorage.getItem('color-theme') === 'dark'){
+                document.getElementById("navbar").style.color = 'white';
+            }
+            else {
+                document.getElementById("navbar").style.color = 'rgb(17 24 39)';
+            }
+        } else {
+            document.getElementById("navbar").style.backgroundColor = 'rgb(17, 24, 39)';
+            document.getElementById("navbar").style.color = 'rgb(229 231 235)';
+            
+        }
         prevScrollpos = currentScrollPos;
+    }
+
+    window.onclick = function() {
+        if(window.scrollY === 0){
+            if(localStorage.getItem('color-theme') === 'dark'){
+                document.getElementById("navbar").style.color = 'white';
+            }
+            else {
+                document.getElementById("navbar").style.color = 'rgb(17 24 39)';
+            }
+        }
     }
 </script>
