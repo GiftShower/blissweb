@@ -27,7 +27,7 @@
     }
 </style>
 <main class="dark:from-[#110018] dark:to-[#732a35]">
-    <div class="bg-cover bg-center bgLight h-full" style="margin-top: -4.5rem; padding-top: 4.5rem" id="mainBG">
+    <div class="bg-cover bg-center bgLight h-full overflow-hidden" style="margin-top: -4.5rem; padding-top: 4.5rem" id="mainBG">
         <div class="max-w-screen-xl px-4 py-8 lg:py-16 mx-auto">
             <div class="grid items-center gap-8 mb-8 sm:mb-0 lg:gap-12 lg:grid-cols-12 h-screen -mt-[144px]">
                 <div class="mt-48 lg:mt-0 col-span-6 px-4 text-center sm:mb-6 lg:text-left lg:mb-0">
@@ -61,13 +61,13 @@
             </defs>
         </svg>
         <div class="h-72 min-w-[1440px] bg-gradient-to-b from-transparent to-[#EBBBD3] dark:to-[#18040A] -mt-32"
-        style="clip-path: url(#mask1)">
+        style="clip-path: url(#mask1);">
         </div>
     </div>
     <!-- More main page content here... -->
 
     <!-- Features section.html -->
-    <div class="relative bg-[#EBBBD3] dark:bg-[#18040A]" id="features">
+    <div class="relative bg-[#EBBBD3] dark:bg-[#18040A] overflow-hidden" id="features">
         <div class="flex flex-col items-center lg:mx-auto lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
             <div class="relative sm:py-8 lg:py-0">
                 <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
@@ -146,7 +146,7 @@
 
 
     <!-- Hero section.html -->
-    <div class="bg-[#E1BBF1] dark:bg-[#120019]">
+    <div class="bg-[#E1BBF1] dark:bg-[#120019] overflow-hidden">
         <div class="overflow-hidden sm:pt-6 lg:relative">
             <div class="max-w-md px-4 mx-auto sm:max-w-3xl sm:px-6 pb-8 lg:grid lg:max-w-7xl lg:grid-cols-2 lg:gap-12 lg:px-8">
                 <div>
@@ -217,7 +217,7 @@
         </div>
     </div>
     <!-- OSS intro -->
-    <div class="relative bg-[#EBC1C9] dark:bg-[#260229]">
+    <div class="relative bg-[#EBC1C9] dark:bg-[#260229] overflow-hidden">
         <div class="lg:mx-auto pt-6 lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
             <div class="relative sm:py-8 lg:py-0">
                 <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
@@ -298,7 +298,7 @@
 
 
     <!-- Logo cloud section.html -->
-    <div class="bg-[#F5E4DF] dark:bg-[#3d0626]">
+    <div class="bg-[#F5E4DF] dark:bg-[#3d0626] overflow-hidden">
         <div class="max-w-md px-4 mx-auto md:pt-12 md:pb-8 sm:max-w-3xl sm:px-6 sm:pb-8 lg:max-w-7xl lg:px-8 lg:mb-16">
             <div class="lg:grid lg:grid-cols-2 lg:items-center lg:gap-24">
                 <div class="glass px-8 pb-6">
@@ -356,7 +356,7 @@
     </div>
     <!-- Download section.html  -->
 
-    <div id="dlmenu" class="text-center relative bg-[#E1BDE1] dark:bg-[#291d29] dark:text-white">
+    <div id="dlmenu" class="text-center relative bg-[#E1BDE1] dark:bg-[#291d29] dark:text-white overflow-hidden ">
         <h2 class="text-4xl font-black tracking-tight mb-12">BlissOS Downloads</h2>
         {{ partial "dlselect.html" . }}
         <p class="pt-12 m-4">*Not all Microsoft Surface devices need Surface builds. Check our Documentation to see which devices these builds are supported</p>

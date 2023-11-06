@@ -19,9 +19,13 @@
 </script>
 
 {{ $styles := resources.Get "/css/style.css" | postCSS }}
+{{ $dlstyles := resources.Get "/css/dlstyle.scss" | toCSS | postCSS }}
 {{ if .Site.IsServer }}
 <link rel="stylesheet" href="{{ $styles.RelPermalink }}" />
+<link rel="stylesheet" href="{{ $dlstyles.RelPermalink }}" />
 {{ else }}
 {{ $styles := $styles | minify | fingerprint | resources.PostProcess }}
+{{ $dlstyles := $dlstyles | toCSS | minify | fingerprint | resources.PostProcess }}
 <link rel="stylesheet" href="{{ $styles.RelPermalink }}" integrity="{{ $styles.Data.Integrity }}" />
+<link rel="stylesheet" href="{{ $dlstyles.RelPermalink }}" integrity="{{ $dlstyles.Data.Integrity }}" />
 {{ end }}
