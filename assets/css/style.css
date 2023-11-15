@@ -3797,10 +3797,6 @@ EmojiSymbols;
   color: rgb(156 163 175 / 0.6);
 }
 
-.group:hover .group-hover\:opacity-50 {
-  opacity: 0.5;
-}
-
 .group:focus .group-focus\:opacity-70 {
   opacity: 0.7;
 }
