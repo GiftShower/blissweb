@@ -107,10 +107,12 @@
     window.onload = function () {
         if(window.scrollY === 0){
             if(localStorage.getItem('color-theme') === 'dark'){
+                document.getElementById("navbar").style.color = 'white';
                 document.getElementById("bTitle").style.color = 'white';
                 document.getElementById("bIcon").style.filter = 'none';
             }
             else {
+                document.getElementById("navbar").style.color = 'rgb(17 24 39)';
                 document.getElementById("bTitle").style.color = 'rgb(17 24 39)';
                 document.getElementById("bIcon").style.filter= 'invert(8%) sepia(20%) saturate(1405%) hue-rotate(182deg) brightness(7%) contrast(97%)';
             }
