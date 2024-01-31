@@ -1026,6 +1026,10 @@ video {
   border-width: 0;
 }
 
+.visible {
+  visibility: visible;
+}
+
 .absolute {
   position: absolute;
 }
@@ -1203,8 +1207,16 @@ video {
   display: inline;
 }
 
+.\!inline {
+  display: inline !important;
+}
+
 .flex {
   display: flex;
+}
+
+.\!flex {
+  display: flex !important;
 }
 
 .inline-flex {
@@ -1341,6 +1353,10 @@ video {
 
 .flex-row {
   flex-direction: row;
+}
+
+.\!flex-row {
+  flex-direction: row !important;
 }
 
 .flex-col {
@@ -1567,8 +1583,8 @@ video {
   padding: 2rem;
 }
 
-.p-0 {
-  padding: 0px;
+.\!p-0 {
+  padding: 0px !important;
 }
 
 .px-1 {
@@ -1678,6 +1694,10 @@ video {
 
 .pt-8 {
   padding-top: 2rem;
+}
+
+.pb-12 {
+  padding-bottom: 3rem;
 }
 
 .text-center {
@@ -2229,6 +2249,14 @@ EmojiSymbols;
        object-position: left;
   }
 
+  .sm\:p-0 {
+    padding: 0px;
+  }
+
+  .sm\:\!p-0 {
+    padding: 0px !important;
+  }
+
   .sm\:px-0 {
     padding-left: 0px;
     padding-right: 0px;
@@ -2268,6 +2296,10 @@ EmojiSymbols;
 
   .sm\:pt-64 {
     padding-top: 16rem;
+  }
+
+  .sm\:\!pt-8 {
+    padding-top: 2rem !important;
   }
 
   .sm\:text-4xl {
@@ -2331,6 +2363,10 @@ EmojiSymbols;
     justify-content: space-between;
   }
 
+  .md\:\!p-0 {
+    padding: 0px !important;
+  }
+
   .md\:px-1 {
     padding-left: 0.25rem;
     padding-right: 0.25rem;
@@ -2356,6 +2392,10 @@ EmojiSymbols;
 
   .md\:pt-6 {
     padding-top: 1.5rem;
+  }
+
+  .md\:\!pt-8 {
+    padding-top: 2rem !important;
   }
 
   .md\:text-4xl {
@@ -2502,6 +2542,10 @@ EmojiSymbols;
     gap: 6rem;
   }
 
+  .lg\:\!p-0 {
+    padding: 0px !important;
+  }
+
   .lg\:px-0 {
     padding-left: 0px;
     padding-right: 0px;
@@ -2538,6 +2582,10 @@ EmojiSymbols;
 
   .lg\:pl-12 {
     padding-left: 3rem;
+  }
+
+  .lg\:\!pt-0 {
+    padding-top: 0px !important;
   }
 
   .lg\:text-left {
