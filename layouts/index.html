@@ -304,15 +304,13 @@
              style="clip-path: url(#mask4)">
         </div>
     </div>
-
     <div class="bg-[#E1BBF1] dark:bg-[#120019] overflow-hidden">
         <div class="overflow-hidden sm:pt-6 mb-8 lg:relative">
-            <div class="max-w-md px-4 mx-auto sm:max-w-3xl sm:px-6 pb-8 lg:grid lg:max-w-7xl lg:grid-cols-2 lg:gap-12 lg:px-8">
-                <div>
-                    <div class="md:mt-8 glass">
-                        {{ partial "description.html" . }}
-                    </div>
+            <div class="items-center max-w-md px-4 mx-auto sm:max-w-3xl sm:px-6 pb-8 lg:grid lg:max-w-7xl lg:grid-cols-2 lg:gap-12 lg:px-8">
+                <div class="md:mt-8 glass">
+                    {{ partial "description.html" . }}
                 </div>
+                {{ partial "descimage.html" . }}
             </div>
         </div>
         <svg width="0" height="0">

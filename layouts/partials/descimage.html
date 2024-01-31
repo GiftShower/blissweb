@@ -1,0 +1,41 @@
+<div class="splide" id="imgspl" style="padding: 0 !important;" aria-label="Bliss img">
+    <div class="splide__track">
+        <ul class="splide__list">
+            <li class="splide__slide">
+                <div class="pt-8 sm:pt-0">
+                    {{ $hero := resources.GetMatch "images/pages/bliss_pc_home.jpg" }}
+                    <img src="{{ $hero.RelPermalink }}"
+                         width="100%" height="" alt="TailBliss Hero"
+                         class="w-full max-w-xl mx-auto border-gray-950 border-[16px] rounded-lg " />
+                </div>
+            </li>
+            <li class="splide__slide">
+                <div class="pt-8 sm:pt-0">
+                    {{ $heroOne := resources.Get "images/pages/bliss_settings.jpg" }}
+
+                    <img src="{{ $heroOne.RelPermalink }}"
+                         alt="BlissOS multitask img"
+                         class="rounded-lg" loading="lazy"/>
+                </div>
+            </li>
+            <li class="splide__slide">
+                <div class="pt-8 sm:pt-0">
+                    {{ $heroOne := resources.Get "images/pages/bliss_settings.jpg" }}
+
+                    <img src="{{ $heroOne.RelPermalink }}"
+                         alt="BlissOS multitask img"
+                         class="rounded-lg" loading="lazy"/>
+                </div>
+            </li>
+            <li class="splide__slide">
+                <div class="pt-8 sm:pt-0">
+                    {{ $heroOne := resources.Get "images/pages/bliss_settings.jpg" }}
+
+                    <img src="{{ $heroOne.RelPermalink }}"
+                         alt="BlissOS multitask img"
+                         class="rounded-lg" loading="lazy"/>
+                </div>
+            </li>
+        </ul>
+    </div>
+</div>

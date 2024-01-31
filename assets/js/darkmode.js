@@ -1,7 +1,16 @@
 import Splide from "@splidejs/splide";
 document.addEventListener('DOMContentLoaded', function () {
-    var splide = new Splide( '.splide' );
-    splide.mount();
+    const splid = new Splide('.splide', {
+        arrows: false,
+        autoplay: true,
+        rewind: true
+    });
+    splid.mount();
+    new Splide('#imgspl', {
+        arrows: false,
+        drag: false,
+        pagination: false
+    }).sync(splid).mount();
 });
 
 const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
