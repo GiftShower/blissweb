@@ -7,9 +7,11 @@ document.addEventListener('DOMContentLoaded', function () {
     });
     splid.mount();
     new Splide('#imgspl', {
+        type: "fade",
         arrows: false,
         drag: false,
         pagination: false
+
     }).sync(splid).mount();
 });
 

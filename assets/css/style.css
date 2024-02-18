@@ -1207,16 +1207,8 @@ video {
   display: inline;
 }
 
-.\!inline {
-  display: inline !important;
-}
-
 .flex {
   display: flex;
-}
-
-.\!flex {
-  display: flex !important;
 }
 
 .inline-flex {
@@ -1355,10 +1347,6 @@ video {
   flex-direction: row;
 }
 
-.\!flex-row {
-  flex-direction: row !important;
-}
-
 .flex-col {
   flex-direction: column;
 }
@@ -1435,6 +1423,26 @@ video {
 
 .border-\[16px\] {
   border-width: 16px;
+}
+
+.border-\[32px\] {
+  border-width: 32px;
+}
+
+.border-b-\[20px\] {
+  border-bottom-width: 20px;
+}
+
+.border-l-\[12px\] {
+  border-left-width: 12px;
+}
+
+.border-r-\[12px\] {
+  border-right-width: 12px;
+}
+
+.border-t-\[20px\] {
+  border-top-width: 20px;
 }
 
 .border-gray-950 {
@@ -1567,6 +1575,10 @@ video {
      object-fit: fill;
 }
 
+.\!p-0 {
+  padding: 0px !important;
+}
+
 .p-2 {
   padding: 0.5rem;
 }
@@ -1581,10 +1593,6 @@ video {
 
 .p-8 {
   padding: 2rem;
-}
-
-.\!p-0 {
-  padding: 0px !important;
 }
 
 .px-1 {
@@ -1694,10 +1702,6 @@ video {
 
 .pt-8 {
   padding-top: 2rem;
-}
-
-.pb-12 {
-  padding-bottom: 3rem;
 }
 
 .text-center {
@@ -2249,14 +2253,6 @@ EmojiSymbols;
        object-position: left;
   }
 
-  .sm\:p-0 {
-    padding: 0px;
-  }
-
-  .sm\:\!p-0 {
-    padding: 0px !important;
-  }
-
   .sm\:px-0 {
     padding-left: 0px;
     padding-right: 0px;
@@ -2282,6 +2278,10 @@ EmojiSymbols;
     padding-bottom: 2rem;
   }
 
+  .sm\:\!pt-8 {
+    padding-top: 2rem !important;
+  }
+
   .sm\:pb-8 {
     padding-bottom: 2rem;
   }
@@ -2296,10 +2296,6 @@ EmojiSymbols;
 
   .sm\:pt-64 {
     padding-top: 16rem;
-  }
-
-  .sm\:\!pt-8 {
-    padding-top: 2rem !important;
   }
 
   .sm\:text-4xl {
@@ -2363,10 +2359,6 @@ EmojiSymbols;
     justify-content: space-between;
   }
 
-  .md\:\!p-0 {
-    padding: 0px !important;
-  }
-
   .md\:px-1 {
     padding-left: 0.25rem;
     padding-right: 0.25rem;
@@ -2392,10 +2384,6 @@ EmojiSymbols;
 
   .md\:pt-6 {
     padding-top: 1.5rem;
-  }
-
-  .md\:\!pt-8 {
-    padding-top: 2rem !important;
   }
 
   .md\:text-4xl {
@@ -2542,10 +2530,6 @@ EmojiSymbols;
     gap: 6rem;
   }
 
-  .lg\:\!p-0 {
-    padding: 0px !important;
-  }
-
   .lg\:px-0 {
     padding-left: 0px;
     padding-right: 0px;
@@ -2576,16 +2560,16 @@ EmojiSymbols;
     padding-bottom: 5rem;
   }
 
+  .lg\:\!pt-0 {
+    padding-top: 0px !important;
+  }
+
   .lg\:pb-16 {
     padding-bottom: 4rem;
   }
 
   .lg\:pl-12 {
     padding-left: 3rem;
-  }
-
-  .lg\:\!pt-0 {
-    padding-top: 0px !important;
   }
 
   .lg\:text-left {
