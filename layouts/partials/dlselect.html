@@ -1,3 +1,4 @@
+{{ $imageZenith := resources.Get "images/pages/blissified_04.png" }}
 {{ $image17 := resources.Get "images/pages/bliss17.png" }}
 {{ $image16 := resources.Get "images/pages/bliss16_colors.png" }}
 {{ $image15 := resources.Get "images/pages/bliss15.png" }}
@@ -138,52 +139,6 @@
             </button>
         </div>
     </div>
-
-    <div class='float-left glass p-4 overflow-hidden opt close blis text-black'
-         style="background-image: url('{{ $image16.RelPermalink }}');">
-        <h1 class="text-4xl">BlissOS</h1>
-        <div style="all: unset">
-            <p class="text-2xl" style="visibility: visible; opacity: 1;">Zenith</p>
-        </div>
-        <h2 class="text-xl">Android 14</h2>
-        <div class="flex flex-row justify-around">
-            <div>
-                <h2>Kernel version</h2>
-                <p>6.7</p>
-            </div>
-            <div>
-                <p>Mesa version</p>
-                <p>24.0.x</p>
-            </div>
-        </div>
-        <p class="h-1 my-4 bg-white w-auto rounded"></p>
-        <section class="v">
-            <input id="f4" name="var4" type="radio" value="FOSS" checked="checked"/>
-            <label for="f4">
-                FOSS
-            </label>
-            <input id="g4" name="var4" type="radio" value="GApps"/>
-            <label for="g4">
-                GApps
-            </label>
-        </section>
-        <p class="h-1 my-4 bg-white w-auto rounded"></p>
-
-        <div class="flex flex-row justify-around">
-            <button type="button"
-                    class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
-                text-base px-5 py-2.5 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800
-                thrtn" onclick="dlVariant('general',4)">
-                Generic
-            </button>
-            <button type="button"
-                    class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
-                text-base px-5 py-2.5 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800
-                thrtn" onclick="dlVariant('surface',4)" >
-                Surface
-            </button>
-        </div>
-    </div>
     <div class='float-left relative glass p-4 overflow-hidden opt open blis text-white'
          style="background-image: url('{{ $image17.RelPermalink }}');">
         <h1 class="text-4xl">BlissOS</h1>
@@ -203,7 +158,52 @@
         </div>
         <p class="h-1 my-4 bg-white w-auto rounded"></p>
         <section class="v">
-            <input id="f5" name="var5" type="radio" value="FOSS" checked/>
+            <input id="f4" name="var4" type="radio" value="FOSS" checked/>
+            <label for="f4">
+                FOSS
+            </label>
+            <input id="g4" name="var4" type="radio" value="GApps"/>
+            <label for="g4">
+                GApps
+            </label>
+        </section>
+        <p class="h-1 my-4 bg-white w-auto rounded"></p>
+        <div class="flex flex-row justify-around">
+            <button type="button"
+                    class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
+                text-base px-5 py-2.5 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800
+                thrtn" onclick="dlVariant('general',4)">
+                Generic
+            </button>
+            <button type="button"
+                    class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
+                text-base px-5 py-2.5 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800
+                thrtn" onclick="dlVariant('general',4)">
+                Surface
+            </button>
+        </div>
+
+    </div>
+    <div class='float-left glass p-4 overflow-hidden opt close blis text-white'
+         style="background-image: url('{{ $imageZenith.RelPermalink }}');">
+        <h1 class="text-4xl">BlissOS</h1>
+        <div style="all: unset">
+            <p class="text-2xl" style="visibility: visible; opacity: 1;">Zenith</p>
+        </div>
+        <h2 class="text-xl">Android 14</h2>
+        <div class="flex flex-row justify-around">
+            <div>
+                <h2>Kernel version</h2>
+                <p>6.7</p>
+            </div>
+            <div>
+                <p>Mesa version</p>
+                <p>24.0.x</p>
+            </div>
+        </div>
+        <p class="h-1 my-4 bg-white w-auto rounded"></p>
+        <section class="v">
+            <input id="f5" name="var5" type="radio" value="FOSS" checked="checked"/>
             <label for="f5">
                 FOSS
             </label>
@@ -213,7 +213,6 @@
             </label>
         </section>
         <p class="h-1 my-4 bg-white w-auto rounded"></p>
-
         <div class="flex flex-row justify-around">
             <button type="button"
                     class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
@@ -221,15 +220,8 @@
                 thrtn" onclick="dlVariant('general',5)">
                 Generic
             </button>
-            <button type="button"
-                    class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
-                text-base px-5 py-2.5 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800
-                thrtn" onclick="dlVariant('surface',5)" >
-                Surface
-            </button>
         </div>
     </div>
-
 </div>
 
 <script>
@@ -249,10 +241,10 @@
             isFoss = document.getElementById('f3')
         }
         else if(version === 4) {
-            url = url.concat("BlissOSZenith/")
+            url = url.concat("BlissOS17/")
             isFoss = document.getElementById('f4')
         } else {
-            url = url.concat("BlissOS17/")
+            url = url.concat("BlissOSZenith/")
             isFoss = document.getElementById('f5')
         }
 

@@ -1030,10 +1030,6 @@ video {
   visibility: visible;
 }
 
-.fixed {
-  position: fixed;
-}
-
 .absolute {
   position: absolute;
 }
@@ -1197,10 +1193,6 @@ video {
 
 .mt-8 {
   margin-top: 2rem;
-}
-
-.mt-\[-16px\] {
-  margin-top: -16px;
 }
 
 .mt-\[-32px\] {
@@ -1433,20 +1425,16 @@ video {
   border-width: 1px;
 }
 
-.border-8 {
-  border-width: 8px;
-}
-
 .border-\[16px\] {
   border-width: 16px;
 }
 
-.border-\[32px\] {
-  border-width: 32px;
-}
-
 .border-\[20px\] {
   border-width: 20px;
+}
+
+.border-\[32px\] {
+  border-width: 32px;
 }
 
 .border-b-\[20px\] {
