@@ -55,10 +55,8 @@
     opacity: 0;
     transition: opacity 0.2s linear, visibility 0.5s linear;
   }
-  
-  .v1,
-  .v2,
-  .v3, .v4{
+
+  .blissel section {
     display: flex;
     width: 90%;
     position: relative;
@@ -71,24 +69,24 @@
     border-radius: 3px;
     color: #fff;
   }
-  
-  .v1 > input, .v2 > input, .v3 > input, .v4 > input {
+
+  .blissel section > input {
     display: none;
   }
-  
-  .v1 > input:checked + label, .v2 > input:checked + label, .v3 > input:checked + label , .v4 > input:checked + label{
+
+  .blissel section > input:checked + label {
     color: #000000;
   }
-  
-  .v1 > input:nth-of-type(1):checked ~ label:last-of-type:before, .v2 > input:nth-of-type(1):checked ~ label:last-of-type:before, .v3 > input:nth-of-type(1):checked ~ label:last-of-type:before , .v4 > input:nth-of-type(1):checked ~ label:last-of-type:before{
+
+  .blissel section > input:nth-of-type(1):checked ~ label:last-of-type:before{
     transform: translateX(calc(0% + 0px));
   }
-  
-  .v1 > input:nth-of-type(2):checked ~ label:last-of-type:before, .v2 > input:nth-of-type(2):checked ~ label:last-of-type:before, .v3 > input:nth-of-type(2):checked ~ label:last-of-type:before, , .v4 > input:nth-of-type(2):checked ~ label:last-of-type:before {
+
+  .blissel section > input:nth-of-type(2):checked ~ label:last-of-type:before{
     transform: translateX(calc(100% + 0px));
   }
-  
-  .v1 label, .v2 label, .v3 label, .v4 label {
+
+  .blissel section label {
     flex: 1;
     text-align: center;
     white-space: nowrap;
@@ -99,7 +97,7 @@
     transition: color 250ms cubic-bezier(0, 0.95, 0.38, 0.98);
   }
 
-  .v1 label:last-of-type:before, .v2 label:last-of-type:before, .v3 label:last-of-type:before , .v4 label:last-of-type:before {
+  .blissel section label:last-of-type:before{
     content: "";
     display: block;
     max-width: calc(50% - 0px);
@@ -112,12 +110,12 @@
     z-index: -1;
     transform: translateX(0);
   }
-  
-  .v1 label:before, .v2 label:before, .v3 label:before, .v4 label:before {
+
+  .blissel section label:before{
     background: #fff;
     transition: all 250ms cubic-bezier(0, 0.95, 0.38, 0.98);
   }
-  
-  .v1 label:not(:last-child), .v2 label:not(:last-child), .v3 label:not(:last-child) , .v4 label:not(:last-child){
+
+  .blissel section label:not(:last-child){
     border-right: 1px solid #fff;
   }
