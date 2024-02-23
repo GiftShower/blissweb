@@ -21,7 +21,7 @@ facebook = "https://facebook.com/nusserstudios"
 og_image = "/images/tailbliss-cover.png"
 sitename = "BlissLabs"
 twitter = "@stayblissful"
-description = "BlissOS"
+description = "Open Source OS for PC's, based on AOSP"
 
 [markup]
 [markup.goldmark]
