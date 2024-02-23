@@ -21,12 +21,12 @@
             </div>
         </div>
         <p class="h-1 my-4 bg-white w-auto rounded"></p>
-        <section class="v1">
-            <input id="f1" name="variant" type="radio" value="FOSS" checked/>
+        <section class="v">
+            <input id="f1" name="var" type="radio" value="FOSS" checked/>
             <label for="f1">
                 FOSS
             </label>
-            <input id="g1" name="variant" type="radio" value="GApps"/>
+            <input id="g1" name="var" type="radio" value="GApps"/>
             <label for="g1">
                 GApps
             </label>
@@ -66,12 +66,12 @@
             </div>
         </div>
         <p class="h-1 my-4 bg-white w-auto rounded"></p>
-        <section class="v2">
-            <input id="f2" name="va" type="radio" value="FOSS" checked/>
+        <section class="v">
+            <input id="f2" name="var2" type="radio" value="FOSS" checked/>
             <label for="f2">
                 FOSS
             </label>
-            <input id="g2" name="va" type="radio" value="GApps"/>
+            <input id="g2" name="var2" type="radio" value="GApps"/>
             <label for="g2">
                 GApps
             </label>
@@ -111,12 +111,12 @@
             </div>
         </div>
         <p class="h-1 my-4 bg-white w-auto rounded"></p>
-        <section class="v3">
-            <input id="f3" name="var" type="radio" value="FOSS" checked/>
+        <section class="v">
+            <input id="f3" name="var3" type="radio" value="FOSS" checked="checked"/>
             <label for="f3">
                 FOSS
             </label>
-            <input id="g3" name="var" type="radio" value="GApps"/>
+            <input id="g3" name="var3" type="radio" value="GApps"/>
             <label for="g3">
                 GApps
             </label>
@@ -157,12 +157,12 @@
             </div>
         </div>
         <p class="h-1 my-4 bg-white w-auto rounded"></p>
-        <section class="v4">
-            <input id="f4" name="var" type="radio" value="FOSS" checked/>
+        <section class="v">
+            <input id="f4" name="var4" type="radio" value="FOSS" checked="checked"/>
             <label for="f4">
                 FOSS
             </label>
-            <input id="g4" name="var" type="radio" value="GApps"/>
+            <input id="g4" name="var4" type="radio" value="GApps"/>
             <label for="g4">
                 GApps
             </label>
@@ -202,12 +202,12 @@
             </div>
         </div>
         <p class="h-1 my-4 bg-white w-auto rounded"></p>
-        <section class="v4">
-            <input id="f5" name="var" type="radio" value="FOSS" checked/>
+        <section class="v">
+            <input id="f5" name="var5" type="radio" value="FOSS" checked/>
             <label for="f5">
                 FOSS
             </label>
-            <input id="g5" name="var" type="radio" value="GApps"/>
+            <input id="g5" name="var5" type="radio" value="GApps"/>
             <label for="g5">
                 GApps
             </label>
@@ -218,13 +218,13 @@
             <button type="button"
                     class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
                 text-base px-5 py-2.5 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800
-                thrtn" onclick="dlVariant('general',3)">
+                thrtn" onclick="dlVariant('general',5)">
                 Generic
             </button>
             <button type="button"
                     class="text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg
                 text-base px-5 py-2.5 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800
-                thrtn" onclick="dlVariant('surface',3)" >
+                thrtn" onclick="dlVariant('surface',5)" >
                 Surface
             </button>
         </div>
@@ -248,9 +248,12 @@
             url = url.concat("BlissOS16/")
             isFoss = document.getElementById('f3')
         }
-        else {
+        else if(version === 4) {
             url = url.concat("BlissOSZenith/")
             isFoss = document.getElementById('f4')
+        } else {
+            url = url.concat("BlissOS17/")
+            isFoss = document.getElementById('f5')
         }
 
         if(isFoss.checked){
