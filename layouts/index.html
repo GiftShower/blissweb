@@ -349,12 +349,82 @@
                 </clipPath>
             </defs>
         </svg>
-        <div class="h-72 min-w-[1440px] bg-gradient-to-b from-transparent to-[#E1BDE1] dark:to-[#291d29] pb-4"
+        <div class="h-72 min-w-[1440px] bg-gradient-to-b from-transparent to-[#e38d9d] dark:to-[#320536] pb-4"
              style="clip-path: url(#mask5)">
         </div>
     </div>
-    <!-- Download section.html  -->
 
+    <!-- many ways to install -->
+    <div class="relative bg-[#e38d9d] dark:bg-[#320536] overflow-hidden">
+        <div class="lg:mx-auto pt-6 lg:grid lg:max-w-7xl lg:grid-cols-2 lg:items-start lg:gap-24 lg:px-8">
+            <div class="relative sm:py-8 lg:py-0">
+                <div aria-hidden="true" class="hidden sm:block lg:absolute lg:inset-y-0 lg:right-0 lg:w-screen">
+                    <div
+                            class="absolute inset-y-0 w-full lg:w-[36rem] bg-gray-400 dark:bg-gray-900 right-1/2 rounded-3xl lg:right-72">
+                    </div>
+                    <svg class="absolute -ml-3 top-8 left-1/2 lg:-right-8 lg:left-auto lg:top-12" width="404"
+                         height="392" fill="none" viewBox="0 0 404 392" loading="lazy">
+                        <defs>
+                            <pattern id="02f20b47-fd69-4224-a62a-4c9de5c763f7" x="0" y="0" width="20" height="20"
+                                     patternUnits="userSpaceOnUse">
+                                <rect x="0" y="0" width="4" height="4" class="text-gray-200 dark:text-gray-900/60"
+                                      fill="currentColor" />
+                            </pattern>
+                        </defs>
+                        <rect width="404" height="392" fill="url(#02f20b47-fd69-4224-a62a-4c9de5c763f7)" />
+                    </svg>
+                </div>
+                <div class="relative max-w-md px-4 py-6 mx-auto sm:max-w-3xl sm:px-6 lg:max-w-none lg:px-0 lg:py-20">
+                    <!-- Testimonial card-->
+                    <div class="relative px-48 pt-48 sm:px-64 sm:pt-64 lg:px-0 pb-32 overflow-hidden shadow-xl rounded-2xl">
+                        {{ $missionimage := resources.Get "images/pages/bliss-installer.jpg" }}
+                        {{ with $missionimage }}
+                        {{ with .Resize (printf "%dx%d webp q50" .Width .Height) }}
+                        <img imgh src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}"
+                             class="absolute inset-0 object-cover w-full h-full sm:object-left" alt="TailBliss - Our Mission"
+                             loading="lazy" />
+                        {{ end }}>
+                        {{ end }}
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative max-w-md px-4 mx-auto sm:max-w-3xl sm:px-6 lg:px-0 mt-8">
+                <!-- Content area -->
+                <div class="p-8 glass">
+                    <h2 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-50 sm:text-4xl">
+                        Many ways to install
+                    </h2>
+                    <div class="mt-6 space-y-6 text-gray-900 dark:text-white">
+                        <p class="text-2xl leading-7 font-bold">Choose your preferred way to install</p>
+                        <p class="text-lg leading-7">
+                            There are several ways to install BlissOS on your system, depending on your preference. For those who prefer a more user-friendly approach, BlissOS offers an installer that guides you through the installation process step-by-step. On the other hand, if you have more technical expertise, you can choose to install BlissOS manually by following the instructions provided in our guide. Whichever method you select, BlissOS promises a seamless and hassle-free installation experience.
+                        </p>
+                    </div>
+                    <div class="mt-6">
+                        <a href="https://docs.blissos.org/" target="_blank"  class="text-base font-medium text-indigo-500">
+                            Check our documents for detailed instructions&nbsp&rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <svg width="0" height="0">
+            <defs>
+                <clipPath id="mask4" clipPathUnits="objectBoundingBox">
+                    <path
+                            transform="scale(0.0007, 0.0035)"
+                            d="M0,192L21.8,170.7C43.6,149,87,107,131,106.7C174.5,107,218,149,262,160C305.5,171,349,149,393,160C436.4,171,480,213,524,224C567.3,235,611,213,655,170.7C698.2,128,742,64,785,42.7C829.1,21,873,43,916,90.7C960,139,1004,213,1047,250.7C1090.9,288,1135,288,1178,277.3C1221.8,267,1265,245,1309,213.3C1352.7,181,1396,139,1418,117.3L1440,96L1440,320L1418.2,320C1396.4,320,1353,320,1309,320C1265.5,320,1222,320,1178,320C1134.5,320,1091,320,1047,320C1003.6,320,960,320,916,320C872.7,320,829,320,785,320C741.8,320,698,320,655,320C610.9,320,567,320,524,320C480,320,436,320,393,320C349.1,320,305,320,262,320C218.2,320,175,320,131,320C87.3,320,44,320,22,320L0,320Z">
+                    </path>
+                </clipPath>
+            </defs>
+        </svg>
+        <div class="h-72 min-w-[1440px] bg-gradient-to-b from-transparent to-[#E1BDE1] dark:to-[#291d29]"
+             style="clip-path: url(#mask4)">
+        </div>
+    </div>
+
+    <!-- Funding -->
     <div class="bg-[#E1BDE1] dark:bg-[#291d29] overflow-hidden ">
         <div class="text-center mb-8">
             <h2 class="text-4xl font-black tracking-tight text-black dark:text-white">
@@ -411,7 +481,7 @@
                 </clipPath>
             </defs>
         </svg>
-        <div class="h-72 min-w-[1440px] bg-gradient-to-b from-transparent to-[#EFF3FF] dark:to-[#8E939C] -mt-16"
+        <div class="h-72 min-w-[1440px] bg-gradient-to-b from-transparent to-[#EFF3FF] dark:to-[#0F141D] -mt-16"
              style="clip-path: url(#mask6);">
         </div>
     </div>

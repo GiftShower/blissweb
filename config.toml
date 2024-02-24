@@ -16,10 +16,9 @@ enableInlineShortcodes = true
 #author = "Nusser Studios"
 authorimage = "../assets/images/global/author.webp"
 bgimage = "../assets/images/global/colors.png"
-github = "https://github.com/nusserstudios"
-facebook = "https://facebook.com/nusserstudios"
+github = "https://github.com/BlissOS"
 og_image = "/images/tailbliss-cover.png"
-sitename = "BlissLabs"
+sitename = "BlissOS"
 twitter = "@stayblissful"
 description = "Open Source OS for PC's, based on AOSP"
 
