@@ -20,7 +20,7 @@ github = "https://github.com/BlissOS"
 og_image = "/images/tailbliss-cover.png"
 sitename = "BlissOS"
 twitter = "@stayblissful"
-description = "Open Source OS for PC's, based on AOSP"
+description = "Bliss OS For PC"
 
 [markup]
 [markup.goldmark]
