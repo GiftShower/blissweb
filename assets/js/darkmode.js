@@ -22,10 +22,12 @@ const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
 if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
     themeToggleLightIcon.classList.remove('hidden');
     if(document.getElementById('mainBG') != null ){
+        localStorage.setItem('color-theme', 'dark');
         document.getElementById('mainBG').classList.remove("bgLight");
         document.getElementById('mainBG').classList.add("bgDark");
     }
 } else {
+    localStorage.setItem('color-theme', 'light');
     themeToggleDarkIcon.classList.remove('hidden');
 }
 
