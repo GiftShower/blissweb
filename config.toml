@@ -1,4 +1,4 @@
-baseURL = "https://giftshower.github.io/blissweb/"
+baseURL = "https://blissos.org/"
 title = "BlissOS"
 
 languageCode = "en-us"
@@ -12,11 +12,8 @@ darkmode_js = ["assets/js/darkmode.js"]
 enableInlineShortcodes = true
 
 [params]
-#author = "Nusser Studios"
-authorimage = "../assets/images/global/author.webp"
 bgimage = "../assets/images/global/colors.png"
 github = "https://github.com/BlissOS"
-og_image = "/images/tailbliss-cover.png"
 sitename = "BlissOS"
 twitter = "@stayblissful"
 description = "Bliss OS For PC"
