@@ -92,7 +92,7 @@
                 <div class="relative max-w-md px-4 py-6 mx-auto sm:max-w-3xl sm:px-6 lg:max-w-none lg:px-0 lg:pb-16">
                     <!-- Testimonial card-->
                     <div class="relative px-48 pt-48 sm:px-72 sm:pt-64 lg:px-0 pb-32 overflow-hidden shadow-xl rounded-2xl">
-                        {{ $missionimage := resources.Get "images/pages/bliss_pc_home.jpg" }}
+                        {{ $missionimage := resources.Get "images/pages/bliss_taskbar.png" }}
                         {{ with $missionimage }}
                         {{ with .Resize (printf "%dx%d webp q50" .Width .Height) }}
                         <img imgh src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}"
@@ -196,7 +196,7 @@
                         </svg>
                     </div>
                     <div class="bg-[#E1BBF1] dark:bg-[#120019] relative pl-4 -mr-40 sm:content-none  sm:mx-auto sm:max-w-fit sm:px-0 lg:h-full lg:max-w-none lg:pl-12 box-border">
-                        {{ $heroOne := resources.Get "images/pages/bliss_settings.jpg" }}
+                        {{ $heroOne := resources.Get "images/pages/bliss_customize.png" }}
 
                         <img src="{{ $heroOne.RelPermalink }}"
                              alt="BlissOS multitask img"
