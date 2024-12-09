@@ -8,6 +8,7 @@
 <meta name="msapplication-TileColor" content="#da532c">
 <meta name="theme-color" content="#ffffff">
 {{ partial "meta" . }}
+<script src="https://kit.fontawesome.com/bc56c2b7b7.js" crossorigin="anonymous"></script>
 <script>
     // On page load or when changing themes, best to add inline in `head` to avoid FOUC
     if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
@@ -18,17 +19,8 @@
 </script>
 
 {{ $styles := resources.Get "css/style.css" | postCSS }}
-{{ $dlstyles := resources.Get "css/dlstyle.scss" | toCSS | postCSS }}
-{{ $splide := resources.Get "css/splide-sea-green.css" | toCSS | postCSS }}
-{{ if .Site.IsServer }}
-<link rel="stylesheet" href="{{ $styles.RelPermalink }}" />
-<link rel="stylesheet" href="{{ $dlstyles.RelPermalink }}" />
-<link rel="stylesheet" href="{{ $splide.RelPermalink }}" />
-{{ else }}
-{{ $styles := $styles | minify | fingerprint | resources.PostProcess }}
-{{ $dlstyles := $dlstyles | toCSS | minify | fingerprint | resources.PostProcess }}
-{{ $splide := $splide | toCSS | minify | fingerprint | resources.PostProcess }}
-<link rel="stylesheet" href="{{ $styles.RelPermalink }}" integrity="{{ $styles.Data.Integrity }}" />
-<link rel="stylesheet" href="{{ $dlstyles.RelPermalink }}" integrity="{{ $dlstyles.Data.Integrity }}" />
-<link rel="stylesheet" href="{{ $splide.RelPermalink }}" integrity="{{ $splide.Data.Integrity }}" />
-{{ end }}
+{{ $dlstyles := resources.Get "css/dlstyle.scss" | toCSS }}
+{{ $splide := resources.Get "css/splide-sea-green.css"}}
+
+{{ $CSS := slice $styles $dlstyles $splide | resources.Concat "main.css" }}
+<link rel="stylesheet" href="{{ $CSS.RelPermalink }}" media="all">

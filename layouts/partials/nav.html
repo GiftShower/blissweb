@@ -33,7 +33,7 @@
             <a class="px-4 py-2 mt-2 text-sm font-semibold rounded-lg md:mt-0 md:ml-4 hover:text-white focus:text-white hover:bg-indigo-600 focus:bg-indigo-700 focus:outline-none focus:shadow-outline"
                href="{{ .Site.BaseURL }}/licensing">Licensing</a>
             <button id="theme-toggle" type="button"
-                    class="p-2 text-sm text-gray-500 rounded-lg md: dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 md:ml-2 max-w-5 xs:hidden">
+                    class="ml-2 p-2 text-sm text-gray-500 rounded-lg dark:text-gray-400 hover:bg-gray-100 dark:hover:bg-gray-700 focus:outline-none focus:ring-4 focus:ring-gray-200 dark:focus:ring-gray-700 max-w-10 xs:hidden">
                 <svg id="theme-toggle-dark-icon" class="hidden w-5 h-5" fill="currentColor" viewBox="0 0 20 20"
                      xmlns="http://www.w3.org/2000/svg">
                     <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z">
@@ -50,75 +50,66 @@
 </div>
 
 <script>
-    let prevScrollpos = window.scrollY
-    let shouldrunscr = false
+    let prevScrollpos = window.scrollY;
+    let shouldrunscr = false;
 
-    window.onresize = function () {
-        if(window.innerWidth < 766 && document.getElementsByClassName('shouldScroll').length !== 0) {
+    window.onresize = () => {
+        if (window.innerWidth < 766 && document.querySelector('.shouldScroll')) {
             document.getElementById("navbar").style.top = "0";
         }
-    }
+    };
 
-    window.onscroll = function() {
+    window.onscroll = () => {
         const currentScrollPos = window.scrollY;
         const currentWidth = window.innerWidth;
         shouldrunscr = currentWidth >= 766;
-        if(document.getElementsByClassName('shouldScroll').length === 0 || shouldrunscr){
-            if (prevScrollpos > currentScrollPos) {
-                document.getElementById("navbar").style.top = "0";
-            } else {
-                document.getElementById("navbar").style.top = "-80px";
-            }
+
+        if (!document.querySelector('.shouldScroll') || shouldrunscr) {
+            document.getElementById("navbar").style.top = prevScrollpos > currentScrollPos ? "0" : "-80px";
         }
 
-        if(currentScrollPos === 0) {
-            document.getElementById("navbar").style.backgroundColor = 'transparent';
-            if(localStorage.getItem('color-theme') === 'dark'){
-                document.getElementById("navbar").style.color = 'white';
-                document.getElementById("bTitle").style.color = 'white';
-                document.getElementById("bIcon").style.filter = 'none';
-            }
-            else {
-                document.getElementById("navbar").style.color = 'rgb(17 24 39)';
-                document.getElementById("bTitle").style.color = 'rgb(17 24 39)';
-                document.getElementById("bIcon").style.filter= 'invert(8%) sepia(20%) saturate(1405%) hue-rotate(182deg) brightness(7%) contrast(97%)';
+        const navbar = document.getElementById("navbar");
+        const bTitle = document.getElementById("bTitle");
+        const bIcon = document.getElementById("bIcon");
+
+        if (currentScrollPos === 0) {
+            navbar.style.backgroundColor = 'transparent';
+            if (localStorage.getItem('color-theme') === 'dark') {
+                navbar.style.color = 'white';
+                bTitle.style.color = 'white';
+                bIcon.style.filter = 'none';
+            } else {
+                navbar.style.color = 'rgb(17 24 39)';
+                bTitle.style.color = 'rgb(17 24 39)';
+                bIcon.style.filter = 'invert(8%) sepia(20%) saturate(1405%) hue-rotate(182deg) brightness(7%) contrast(97%)';
             }
         } else {
-            document.getElementById("navbar").style.backgroundColor = 'rgb(17, 24, 39)';
-            document.getElementById("bTitle").style.color = 'rgb(229 231 235)';
-            document.getElementById("navbar").style.color = 'rgb(229 231 235)';
-            document.getElementById("bIcon").style.filter = 'none';
+            navbar.style.backgroundColor = 'rgb(17, 24, 39)';
+            navbar.style.color = 'rgb(229 231 235)';
+            bTitle.style.color = 'rgb(229 231 235)';
+            bIcon.style.filter = 'none';
         }
         prevScrollpos = currentScrollPos;
-    }
+    };
 
-    window.onclick = function() {
-        if(window.scrollY === 0){
-            if(localStorage.getItem('color-theme') === 'dark'){
-                document.getElementById("navbar").style.color = 'white';
-                document.getElementById("bTitle").style.color = 'white';
-                document.getElementById("bIcon").style.filter = 'none';
-            }
-            else {
-                document.getElementById("navbar").style.color = 'rgb(17 24 39)';
-                document.getElementById("bTitle").style.color = 'rgb(17 24 39)';
-                document.getElementById("bIcon").style.filter= 'invert(8%) sepia(20%) saturate(1405%) hue-rotate(182deg) brightness(7%) contrast(97%)';
+    const updateNavbarColor = () => {
+        const navbar = document.getElementById("navbar");
+        const bTitle = document.getElementById("bTitle");
+        const bIcon = document.getElementById("bIcon");
+
+        if (window.scrollY === 0) {
+            if (localStorage.getItem('color-theme') === 'dark') {
+                navbar.style.color = 'white';
+                bTitle.style.color = 'white';
+                bIcon.style.filter = 'none';
+            } else {
+                navbar.style.color = 'rgb(17 24 39)';
+                bTitle.style.color = 'rgb(17 24 39)';
+                bIcon.style.filter = 'invert(8%) sepia(20%) saturate(1405%) hue-rotate(182deg) brightness(7%) contrast(97%)';
             }
         }
-    }
+    };
 
-    window.onload = function () {
-        if(window.scrollY === 0){
-            if(localStorage.getItem('color-theme') === 'dark'){
-                document.getElementById("navbar").style.color = 'white';
-                document.getElementById("bTitle").style.color = 'white';
-                document.getElementById("bIcon").style.filter = 'none';
-            }
-            else {
-                document.getElementById("navbar").style.color = 'rgb(17 24 39)';
-                document.getElementById("bTitle").style.color = 'rgb(17 24 39)';
-                document.getElementById("bIcon").style.filter= 'invert(8%) sepia(20%) saturate(1405%) hue-rotate(182deg) brightness(7%) contrast(97%)';
-            }
-        }
-    }
+    window.onclick = updateNavbarColor;
+    window.onload = updateNavbarColor;
 </script>

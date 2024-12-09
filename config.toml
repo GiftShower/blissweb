@@ -7,7 +7,7 @@ DefaultContentLanguage = "en"
 enableEmoji = true
 enableGitInfo = true
 enableRobotsTXT = true
-paginate = 9
+pagination.pagerSize = 9
 darkmode_js = ["assets/js/darkmode.js"]
 enableInlineShortcodes = true
 
@@ -17,6 +17,9 @@ github = "https://github.com/BlissOS"
 sitename = "BlissOS"
 twitter = "@stayblissful"
 description = "Bliss OS For PC"
+
+[params.style]
+
 
 [markup]
 [markup.goldmark]
