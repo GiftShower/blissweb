@@ -1765,6 +1765,11 @@ video {
   padding-bottom: 24rem;
 }
 
+.px-32 {
+  padding-left: 8rem;
+  padding-right: 8rem;
+}
+
 .pb-16 {
   padding-bottom: 4rem;
 }
@@ -2229,8 +2234,8 @@ EmojiSymbols;
   background-color: rgb(17 24 39 / var(--tw-bg-opacity, 1));
 }
 
-.dark\:bg-gray-900\/10:is(.dark *) {
-  background-color: rgb(17 24 39 / 0.1);
+.dark\:bg-gray-900\/80:is(.dark *) {
+  background-color: rgb(17 24 39 / 0.8);
 }
 
 .dark\:bg-red-600:is(.dark *) {

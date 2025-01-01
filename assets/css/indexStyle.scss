@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap');
+* {
+  font-family: 'Rubik', sans-serif;
+}
+
+#mainBG {
+  background-image: url('{{ resources.Get "images/pages/bliss16_colors.png" }} ');
+}
+*.dark #mainBG {
+  background-image: url('{{ resources.Get "images/pages/bliss16_colors_dark.png" }} ');
+}
+
+@for $i from 1 through 6 {
+  .crv#{$i} {
+    clip-path: url(#mask#{$i});
+  }
+}
