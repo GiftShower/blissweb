@@ -1,20 +1,3 @@
-import Splide from "@splidejs/splide";
-document.addEventListener('DOMContentLoaded', function () {
-    const splid = new Splide('.splide', {
-        arrows: false,
-        autoplay: true,
-        rewind: true
-    });
-    splid.mount();
-    new Splide('#imgspl', {
-        type: "fade",
-        arrows: false,
-        drag: false,
-        pagination: false
-
-    }).sync(splid).mount();
-});
-
 const themeToggleDarkIcon = document.getElementById('theme-toggle-dark-icon');
 const themeToggleLightIcon = document.getElementById('theme-toggle-light-icon');
 

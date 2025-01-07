@@ -111,8 +111,7 @@
     <div class="relative bg-[#e38d9d] dark:bg-[#320536] overflow-hidden">
         <div class="relative px-2 mx-auto max-w-7xl">
             <div class="text-center">
-                <h2
-                        class="text-3xl font-black tracking-tight text-black dark:text-white sm:text-4xl">
+                <h2 class="text-3xl font-black tracking-tight text-black dark:text-white sm:text-4xl">
                     Many ways to install
                 </h2>
                 <p class=" mx-auto mt-3 text-xl text-black dark:text-gray-200 sm:mt-4">
@@ -242,7 +241,7 @@
     </div>
 
     <!-- Other projects -->
-    <div class="relative px-1 pb-4 bg-opacity-50 bg-indigo-100 dark:bg-opacity-50 dark:bg-slate-800 lg:px-8">
+    <div class="relative px-1 bg-opacity-50 bg-indigo-100 dark:bg-opacity-50 dark:bg-slate-800 lg:px-8">
         <div class="relative px-2 mx-auto max-w-7xl">
             <div class="text-center">
                 <h2
@@ -256,51 +255,15 @@
 
             <div class="mx-auto text-gray-900 max-w-7xl dark:text-gray-50 md:px-1.5">
                 <div class="px-4 text-gray-900 dark:text-white not-prose">
-                    <div class="grid gap-4 mx-auto mt-12 mb-4 lg:max-w-none md:grid-cols-3">
-                        <!-- Cards -->
-                        <div class="flex flex-col overflow-hidden rounded-lg shadow-lg bg-gray-50 dark:bg-gray-900 z-10">
-                            <a href="https://blissroms.org/" class="h-64 bg-center bg-no-repeat bg-cover" style="background-image: url('{{ resources.Get "images/pages/bliss-roms.png" }}')">
-                            <div class="p-6">
-                                <div class="flex-1">
-                                    <a href="https://blissroms.org/"
-                                       class="block mt-2 text-2xl font-black text-gray-900 dark:text-gray-200 hover:text-indigo-600 dark:hover:text-indigo-500 hover:underline">
-                                        BlissRoms
-                                    </a>
-                                    <p class="mt-3 text-base text-gray-900 dark:text-gray-300">
-                                        A fully featured replacement OS for your Android device based off AOSP.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="flex flex-col overflow-hidden rounded-lg shadow-lg bg-gray-50 dark:bg-gray-900 z-10">
-                            <a href="https://android-generic.github.io/" class="h-64 bg-center bg-no-repeat bg-cover" style="background-image: url('{{ resources.Get "images/pages/ag_logo_black.png" }}')">
-                            <div class="p-6">
-                                <div class="flex-1">
-                                    <a href="https://android-generic.github.io/"
-                                       class="block mt-2 text-2xl font-black text-gray-900 dark:text-gray-200 hover:text-indigo-600 dark:hover:text-indigo-500 hover:underline">
-                                        Android Generic
-                                    </a>
-                                    <p class="mt-3 text-base text-gray-900 dark:text-gray-300">
-                                        Bringing Android ROMs to PCs and GSI devices everywhere.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="flex flex-col overflow-hidden rounded-lg shadow-lg bg-gray-50 dark:bg-gray-900 z-10">
-                            <a href="https://waydro.id/" class="h-64 bg-center bg-no-repeat bg-cover" style="background-image: url('{{ resources.Get "images/pages/waydroid.png" }}')">
-                            <div class="p-6">
-                                <div class="flex-1">
-                                    <a href="https://waydro.id/"
-                                       class="block mt-2 text-2xl font-black text-gray-900 dark:text-gray-200 hover:text-indigo-600 dark:hover:text-indigo-500 hover:underline">
-                                       Waydroid
-                                    </a>
-                                    <p class="mt-3 text-base text-gray-900 dark:text-gray-300">
-                                        Waydroid uses a container-based approach to boot a full Android system on a regular GNU/Linux system like Ubuntu.
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
+                    {{ $cardAttr := slice
+                        (dict "title" "BlissRoms" "leader" "Project Lead: Jackeagle" "desc" "A fully featured replacement OS for your Android device based off AOSP, bringing many customizations, features, and optimizations to your device." "url" "https://blissroms.org/" "img" (resources.Get "images/pages/bliss-roms.png") )
+                        (dict "title" "Android-Generic" "leader" "Project Lead: Jon West" "desc" "Bringing Android ROMs to PCs and GSI devices everywhere. Simple to start, easy to use development toolkit. Go get your ROM on :)" "url" "https://android-generic.github.io/" "img" (resources.Get "images/pages/ag_logo_black.png") )
+                        (dict "title" "Boringdroid" "leader" "Project Lead: utzcoz" "desc" "Boringdroid is a boring project to provide patch set to run multi-window on low version AOSP." "url" "https://boringdroid.github.io/" "img" "")
+                        (dict "title" "SupremeGamers" "leader" "Project Lead: Axon" "desc" "Biggest Android-x86 Gaming and Modding Community and creators of Gearlock Recovery and Advance Android x86 Installer for Windows." "url" "https://boringdroid.github.io/" "img" "")
+                        (dict "title" "Lindroid" "leader" "Project Lead: Erfan Abdi" "desc" "Lindroid allows for convergent experience on modern Android devices." "url" "https://boringdroid.github.io/" "img" "")
+                        (dict "title" "IzzyOnDroid" "leader" "Project Lead: Andreas Itzchak Rehberg (Izzy)" "desc" "IzzyOnDroid provides a curated repository of FOSS Android apps, transparently labeling anti-features and performing additional scans." "url" "https://boringdroid.github.io/" "img" "")
+                    }}
+                    {{ partial "project-slide.html" (dict "cards" $cardAttr) }}
                 </div>
             </div>
         </div>
