@@ -1174,6 +1174,11 @@ video {
   margin: 1.5rem;
 }
 
+.mx-2 {
+  margin-left: 0.5rem;
+  margin-right: 0.5rem;
+}
+
 .mx-4 {
   margin-left: 1rem;
   margin-right: 1rem;
@@ -1192,16 +1197,6 @@ video {
 .my-8 {
   margin-top: 2rem;
   margin-bottom: 2rem;
-}
-
-.mx-10 {
-  margin-left: 2.5rem;
-  margin-right: 2.5rem;
-}
-
-.mx-2 {
-  margin-left: 0.5rem;
-  margin-right: 0.5rem;
 }
 
 .-ml-3 {
@@ -1320,6 +1315,11 @@ video {
   display: none;
 }
 
+.size-48 {
+  width: 12rem;
+  height: 12rem;
+}
+
 .h-1 {
   height: 0.25rem;
 }
@@ -1368,6 +1368,10 @@ video {
   width: 1.5rem;
 }
 
+.w-80 {
+  width: 20rem;
+}
+
 .w-9 {
   width: 2.25rem;
 }
@@ -1378,18 +1382,6 @@ video {
 
 .w-full {
   width: 100%;
-}
-
-.w-10 {
-  width: 2.5rem;
-}
-
-.w-96 {
-  width: 24rem;
-}
-
-.w-80 {
-  width: 20rem;
 }
 
 .min-w-\[1440px\] {
@@ -1440,6 +1432,10 @@ video {
   max-width: 36rem;
 }
 
+.max-w-48 {
+  max-width: 12rem;
+}
+
 .flex-1 {
   flex: 1 1 0%;
 }
@@ -1454,6 +1450,10 @@ video {
 
 .transform {
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.grid-cols-\[repeat\(auto-fit\2c minmax\(220px\2c 1fr\)\)\] {
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
 }
 
 .flex-row {
@@ -1478,6 +1478,10 @@ video {
 
 .justify-around {
   justify-content: space-around;
+}
+
+.justify-items-center {
+  justify-items: center;
 }
 
 .gap-16 {
@@ -1524,6 +1528,10 @@ video {
 
 .rounded-3xl {
   border-radius: 1.5rem;
+}
+
+.rounded-full {
+  border-radius: 9999px;
 }
 
 .rounded-lg {
@@ -1591,6 +1599,11 @@ video {
 .bg-\[\#e38d9d\] {
   --tw-bg-opacity: 1;
   background-color: rgb(227 141 157 / var(--tw-bg-opacity, 1));
+}
+
+.bg-\[\#f797d2\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(247 151 210 / var(--tw-bg-opacity, 1));
 }
 
 .bg-blue-700 {
@@ -1673,6 +1686,10 @@ video {
 
 .to-\[\#e38d9d\] {
   --tw-gradient-to: #e38d9d var(--tw-gradient-to-position);
+}
+
+.to-\[\#f797d2\] {
+  --tw-gradient-to: #f797d2 var(--tw-gradient-to-position);
 }
 
 .bg-cover {
@@ -1780,11 +1797,6 @@ video {
 .py-96 {
   padding-top: 24rem;
   padding-bottom: 24rem;
-}
-
-.px-10 {
-  padding-left: 2.5rem;
-  padding-right: 2.5rem;
 }
 
 .pb-16 {
@@ -1992,15 +2004,15 @@ video {
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
-.shadow-xl {
-  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
-  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
-  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
-}
-
 .shadow-md {
   --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
   --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.shadow-xl {
+  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
@@ -2241,6 +2253,11 @@ EmojiSymbols;
   background-color: rgb(50 5 54 / var(--tw-bg-opacity, 1));
 }
 
+.dark\:bg-\[\#381d2e\]:is(.dark *) {
+  --tw-bg-opacity: 1;
+  background-color: rgb(56 29 46 / var(--tw-bg-opacity, 1));
+}
+
 .dark\:bg-\[\#3d0626\]:is(.dark *) {
   --tw-bg-opacity: 1;
   background-color: rgb(61 6 38 / var(--tw-bg-opacity, 1));
@@ -2307,6 +2324,10 @@ EmojiSymbols;
 
 .dark\:to-\[\#320536\]:is(.dark *) {
   --tw-gradient-to: #320536 var(--tw-gradient-to-position);
+}
+
+.dark\:to-\[\#381d2e\]:is(.dark *) {
+  --tw-gradient-to: #381d2e var(--tw-gradient-to-position);
 }
 
 .dark\:to-\[\#3d0626\]:is(.dark *) {
