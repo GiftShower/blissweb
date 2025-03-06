@@ -4,10 +4,14 @@
 }
 
 #mainBG {
-  background-image: url('{{ resources.Get "images/pages/bliss16_colors.png" }} ');
+{{ with resources.Get "images/pages/bliss16_colors.png" }}
+  background-image: url('{{ .RelPermalink }} ');
+{{end}}
 }
 *.dark #mainBG {
-  background-image: url('{{ resources.Get "images/pages/bliss16_colors_dark.png" }} ');
+{{ with resources.Get "images/pages/bliss16_colors_dark.png" }}
+  background-image: url('{{ .RelPermalink }} ');
+{{end}}
 }
 
 @for $i from 1 through 6 {
