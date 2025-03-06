@@ -124,7 +124,9 @@
                     <div class="grid gap-4 mx-auto mt-12 mb-4 lg:max-w-none md:grid-cols-3">
                         <!-- Cards -->
                         <div class="flex flex-col overflow-hidden rounded-lg shadow-lg bg-gray-50 dark:bg-gray-900 z-10">
-                            <a href="https://blissroms.org/" class="h-64 bg-center bg-no-repeat bg-cover" style="background-image: url('{{ resources.Get "images/pages/bliss-installer.jpg" }}')">
+                            {{ with resources.Get "images/pages/bliss-installer.jpg" }}
+                            <a href="https://blissroms.org/" class="h-64 bg-center bg-no-repeat bg-cover" style="background-image: url('{{ .RelPermalink }}')"></a>
+                            {{ end }}
                             <div class="p-6">
                                 <div class="flex-1">
                                     <a href="https://docs.blissos.org/installation/using-the-windows-installer/"
@@ -139,8 +141,9 @@
                         </div>
 
                         <div class="flex flex-col overflow-hidden rounded-lg shadow-lg bg-gray-50 dark:bg-gray-900 z-10">
-                            <a href="https://docs.blissos.org/installation/using-auto-install/" class="h-64 bg-center bg-no-repeat bg-cover" style="background-image: url(' {{ resources.Get "images/pages/bliss_install.png"
-                            }} ')">
+                            {{ with resources.Get "images/pages/bliss_install.png" }}
+                            <a href="https://docs.blissos.org/installation/using-auto-install/" class="h-64 bg-center bg-no-repeat bg-cover" style="background-image: url(' {{ .RelPermalink }} ')"></a>
+                                {{ end }}
                             <div class="p-6">
                                 <div class="flex-1">
                                     <a href="https://blissroms.org/"
@@ -155,7 +158,9 @@
                         </div>
 
                         <div class="flex flex-col overflow-hidden rounded-lg shadow-lg bg-gray-50 dark:bg-gray-900 z-10">
-                            <a href="https://blissroms.org/" class="h-64 bg-center bg-no-repeat bg-cover" style="background-image: url('{{ resources.Get "images/pages/grub.png" }}')">
+                            {{ with resources.Get "images/pages/grub.png" }}
+                            <a href="https://blissroms.org/" class="h-64 bg-center bg-no-repeat bg-cover" style="background-image: url('{{ .RelPermalink }}')"></a>
+                                {{ end }}
                             <div class="p-6">
                                 <div class="flex-1">
                                     <a href="https://docs.blissos.org/installation/manual-install-on-linux/"
@@ -323,8 +328,8 @@
             <div class="mx-auto text-gray-900 max-w-7xl dark:text-gray-50 md:px-1.5">
                 <div class="px-4 text-gray-900 dark:text-white not-prose">
                     {{ $cardAttr := slice
-                        (dict "title" "BlissRoms" "leader" "Project Lead: Jackeagle" "desc" "A fully featured replacement OS for your Android device based off AOSP, bringing many customizations, features, and optimizations to your device." "url" "https://blissroms.org/" "img" (resources.Get "images/pages/bliss-roms.png") )
-                        (dict "title" "Android-Generic" "leader" "Project Lead: Jon West" "desc" "Bringing Android ROMs to PCs and GSI devices everywhere. Simple to start, easy to use development toolkit. Go get your ROM on :)" "url" "https://android-generic.github.io/" "img" (resources.Get "images/pages/ag_logo_black.png") )
+                        (dict "title" "BlissRoms" "leader" "Project Lead: Jackeagle" "desc" "A fully featured replacement OS for your Android device based off AOSP, bringing many customizations, features, and optimizations to your device." "url" "https://blissroms.org/" "img" (resources.Get "images/pages/bliss-roms.png").RelPermalink )
+                        (dict "title" "Android-Generic" "leader" "Project Lead: Jon West" "desc" "Bringing Android ROMs to PCs and GSI devices everywhere. Simple to start, easy to use development toolkit. Go get your ROM on :)" "url" "https://android-generic.github.io/" "img" (resources.Get "images/pages/ag_logo_black.png").RelPermalink )
                         (dict "title" "Boringdroid" "leader" "Project Lead: utzcoz" "desc" "Boringdroid is a boring project to provide patch set to run multi-window on low version AOSP." "url" "https://boringdroid.github.io/" "img" (resources.Get "images/pages/boringdroid.png").RelPermalink )
                         (dict "title" "SupremeGamers" "leader" "Project Lead: Axon" "desc" "Biggest Android-x86 Gaming and Modding Community and creators of Gearlock Recovery and Advance Android x86 Installer for Windows." "url" "https://boringdroid.github.io/" "img" (resources.Get "images/pages/sg-logo.png").RelPermalink )
                         (dict "title" "Lindroid" "leader" "Project Lead: Erfan Abdi" "desc" "Lindroid allows for convergent experience on modern Android devices." "url" "https://github.com/linux-on-droid" "img" (resources.Get "images/pages/lindroid.png").RelPermalink )
