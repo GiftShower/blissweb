@@ -13,12 +13,14 @@
     .opt {
         width: 12vw;
         max-width: 120px;
-
-      margin-right: 1.25rem;
+        padding-top: 4rem;
+        margin-right: 1.25rem;
     }
     .opt.open {
         width: 40vw !important;
         max-width: 730px !important;
+        padding-top: 1rem !important;
+        justify-content: center;
       }
     .flx {
         flex-direction: row;
@@ -29,10 +31,11 @@
     .opt {
         width: auto;
         height: 120px;
+        justify-content: center;
 
         margin-left: 1.25rem;
         margin-right: 1.25rem;
-      margin-bottom: 2rem;
+        margin-bottom: 2rem;
     }
     .opt.open {
         height: 380px !important;
@@ -53,7 +56,11 @@
   .opt * {
     visibility: collapse;
     opacity: 0;
-    transition: opacity 0.2s linear, visibility 0.5s linear;
+    transition: opacity 0.2s linear;
+  }
+
+  .close > .hide {
+    display: none;
   }
 
   .blissel section {
