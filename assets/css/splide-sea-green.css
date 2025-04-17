@@ -76,6 +76,10 @@
     width: 2.5em
 }
 
+*.dark .splide__arrow svg {
+    fill: #9ca3af;
+}
+
 .splide__arrow:hover:not(:disabled) svg {
     fill: #5309E0
 }
